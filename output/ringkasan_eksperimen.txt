@@ -1,0 +1,38 @@
+=== RINGKASAN EKSPERIMEN BENCHMARK (TUGAS BESAR AKA TOPIK 88) ===
+Waktu Uji                : 2026-12-18 14:47:14
+Sistem Operasi           : Windows-11-10.0.26300-SP0
+Prosesor / Arsitektur    : Intel64 Family 6 Model 140 Stepping 1, GenuineIntel
+Versi Python             : 3.13.17
+Batas Rekursi Default    : 1000
+Batas Rekursi Uji Besar  : 5000
+Titik RecursionError     : n = 997
+
+--- RINGKASAN DATASET FIFA ---
+File Sumber              : FIFA17_official_data.csv
+Total Baris Pemain       : 17,560
+Total Kolom              : 63
+Klub Unik Bersih         : 632
+Negara Unik Bersih       : 160
+
+--- ANGKA KUNCI HASIL BENCHMARK ---
+Jumlah Titik Uji (n)     : 20 ukuran (0 s.d. 2000)
+Jumlah Trials per n      : 25 batch (mengambil median)
+Rata-rata Rasio (semua n): 2.47x
+Rata-rata Rasio (n >= 4) : 2.82x
+Skala Liga Top (n=20)    : Iteratif = 1.524 µs | Rekursif = 5.573 µs | Rasio = 3.66x | Digit 20! = 19
+Stress Test (n=2000)     : Iteratif = 1213.740 µs | Rekursif = 1747.160 µs | Rasio = 1.44x | Digit 2000! = 5736
+
+--- RASIO REKURSIF/ITERATIF PER RENTANG n ---
+  n = 0..3    : rata-rata 0.51x | min 0.28x | max 0.93x (3 titik)
+  n = 4..32   : rata-rata 3.05x | min 1.50x | max 3.91x (7 titik)
+  n = 33..300 : rata-rata 3.33x | min 2.96x | max 3.90x (5 titik)
+  n > 300     : rata-rata 1.98x | min 1.44x | max 2.86x (5 titik)
+Rekursif lebih lambat pada 17 dari 17 titik uji dengan n >= 4.
+
+--- EKSPONEN PERTUMBUHAN EMPIRIS (regresi log-log, n >= 200) ---
+Iteratif : T(n) ~ n^1.78
+Rekursif : T(n) ~ n^1.43
+Tafsir: eksponen ~1 berarti linear (model biaya perkalian O(1)); eksponen
+mendekati 2 berarti biaya Big Integer mulai dominan (model biaya bit ~ n^2 log n).
+Bandingkan dengan rasio per rentang di atas untuk menjelaskan kapan overhead
+stack frame dominan (n kecil) dan kapan perkalian Big Integer dominan (n besar).
