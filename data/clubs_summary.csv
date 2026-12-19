@@ -1,0 +1,633 @@
+rank,Club,player_count,avg_overall
+1,Juventus,28,79.79
+2,Real Madrid,33,78.79
+3,FC Barcelona,33,78.15
+4,Napoli,26,77.85
+5,Roma,23,77.78
+6,Sevilla FC,28,76.93
+7,Paris Saint-Germain,30,76.63
+8,Arsenal,33,76.45
+9,Manchester United,32,76.22
+10,SL Benfica,30,76.1
+11,Athletic Club de Bilbao,26,76.04
+12,Manchester City,33,76.0
+13,Milan,25,75.84
+14,Inter,28,75.71
+15,FC Bayern München,26,75.58
+16,Sporting CP,29,75.48
+17,Bayer 04 Leverkusen,28,75.21
+18,Borussia Dortmund,31,75.13
+19,Atlético Madrid,33,75.0
+20,FC Porto,29,74.62
+21,Chelsea,32,74.56
+22,Beşiktaş JK,28,74.36
+23,RCD Espanyol,28,74.36
+24,Torino,26,74.15
+25,FC Schalke 04,32,74.12
+26,Lazio,26,74.0
+27,Zenit St. Petersburg,30,73.87
+28,Sassuolo,28,73.86
+29,Villarreal CF,32,73.75
+30,Udinese,26,73.73
+31,Fiorentina,28,73.46
+32,Liverpool,32,73.44
+33,Shakhtar Donetsk,27,73.41
+34,Valencia CF,32,73.25
+35,Real Betis,25,73.24
+36,TSG 1899 Hoffenheim,26,73.23
+37,Southampton,33,73.21
+38,Fenerbahçe SK,30,73.17
+39,RC Celta,33,73.03
+40,Tottenham Hotspur,33,73.03
+41,Real Sociedad,33,72.88
+42,FC Krasnodar,27,72.81
+43,PFC CSKA Moscow,22,72.77
+44,Chievo Verona,25,72.76
+45,Ajax,30,72.73
+46,Crystal Palace,33,72.42
+47,Málaga CF,33,72.42
+48,Borussia Mönchengladbach,32,72.38
+49,Lokomotiv Moscow,28,72.36
+50,AS Monaco,33,72.33
+51,Everton,33,72.33
+52,Atalanta,27,72.33
+53,Deportivo de La Coruña,33,72.24
+54,1. FC Köln,26,72.12
+55,Medipol Başakşehir FK,24,72.04
+56,CD Leganés,33,72.0
+57,West Ham United,32,72.0
+58,UD Las Palmas,33,71.97
+59,Bologna,26,71.96
+60,AS Saint-Étienne,30,71.93
+61,Newcastle United,30,71.93
+62,Stoke City,33,71.91
+63,Swansea City,32,71.88
+64,SC Braga,30,71.87
+65,VfL Wolfsburg,32,71.81
+66,RSC Anderlecht,26,71.81
+67,PSV,30,71.8
+68,Sampdoria,24,71.75
+69,FC Girondins de Bordeaux,31,71.74
+70,SD Eibar,30,71.73
+71,Deportivo Alavés,28,71.71
+72,Spartak Moscow,28,71.71
+73,Olympiacos CFP,25,71.68
+74,1. FSV Mainz 05,32,71.62
+75,Trabzonspor,24,71.62
+76,OGC Nice,32,71.59
+77,Feyenoord,29,71.59
+78,Genoa,28,71.54
+79,Vitória Guimarães,30,71.53
+80,Olympique Lyonnais,33,71.52
+81,CA Osasuna,33,71.36
+82,Club Brugge KV,27,71.33
+83,KAA Gent,27,71.3
+84,SV Werder Bremen,31,71.19
+85,Sunderland,33,71.18
+86,Leicester City,32,71.06
+87,Olympique de Marseille,33,71.03
+88,Galatasaray SK,30,70.93
+89,PAOK,26,70.81
+90,Eintracht Frankfurt,29,70.72
+91,Watford,31,70.61
+92,Levante UD,28,70.61
+93,Granada CF,32,70.59
+94,LOSC Lille,27,70.56
+95,SC Freiburg,27,70.52
+96,FC Augsburg,33,70.45
+97,KRC Genk,27,70.44
+98,Tigres U.A.N.L.,29,70.41
+99,Stade Malherbe Caen,27,70.37
+100,Boca Juniors,28,70.36
+101,Empoli,26,70.35
+102,Hertha BSC,29,70.34
+103,Toulouse Football Club,32,70.34
+104,Vitória de Setúbal,24,70.21
+105,Botafogo,20,70.2
+106,Internacional,20,70.15
+107,Panathinaikos FC,28,70.14
+108,Osmanlıspor,30,70.13
+109,Norwich City,30,70.07
+110,Monterrey,30,69.97
+111,Grêmio,20,69.95
+112,Palmeiras,20,69.95
+113,Sheffield Wednesday,30,69.9
+114,América FC (Minas Gerais),20,69.9
+115,En Avant de Guingamp,31,69.87
+116,Rayo Vallecano,28,69.86
+117,River Plate,30,69.83
+118,Real Sporting de Gijón,33,69.79
+119,Stade Rennais FC,32,69.75
+120,Montpellier HSC,30,69.73
+121,Club Atlético Lanús,30,69.7
+122,Independiente,26,69.62
+123,Hannover 96,28,69.43
+124,Hellas Verona,24,69.42
+125,Rubin Kazan,30,69.4
+126,Hull City,33,69.39
+127,Standard de Liège,27,69.37
+128,Angers SCO,33,69.36
+129,Club Athletico Paranaense,20,69.35
+130,Santos,20,69.35
+131,Bursaspor,30,69.33
+132,Cagliari,27,69.3
+133,Aston Villa,30,69.27
+134,Dijon FCO,27,69.26
+135,RB Leipzig,30,69.23
+136,AZ Alkmaar,28,69.21
+137,Fluminense,20,69.2
+138,Universidad Católica,25,69.16
+139,Independiente Santa Fe,28,69.14
+140,Hamburger SV,33,69.12
+141,FC Basel 1893,26,69.12
+142,San Lorenzo de Almagro,30,69.1
+143,Atiker Konyaspor,24,69.0
+144,FC Lorient,32,68.97
+145,Getafe CF,28,68.89
+146,Sporting Club de Bastia,28,68.89
+147,VfB Stuttgart,26,68.88
+148,KV Oostende,27,68.85
+149,FC København,25,68.76
+150,Cruz Azul,24,68.75
+151,Figueirense,20,68.75
+152,Real Valladolid CF,27,68.74
+153,FC Paços de Ferreira,30,68.73
+154,Atlético Nacional,28,68.71
+155,Os Belenenses,24,68.62
+156,Junior FC,28,68.61
+157,Bournemouth,33,68.61
+158,Racing Club,30,68.6
+159,Santa Cruz,20,68.6
+160,Girona FC,27,68.59
+161,Kayserispor,25,68.52
+162,SV Darmstadt 98,31,68.52
+163,Middlesbrough,33,68.52
+164,Rio Ave FC,30,68.5
+165,CF Reus Deportiu,25,68.48
+166,Monarcas Morelia,30,68.47
+167,Clube Sport Marítimo,28,68.46
+168,São Paulo,20,68.45
+169,FC Nantes,32,68.44
+170,GD Chaves,27,68.41
+171,Coritiba,20,68.4
+172,UD Almería,28,68.39
+173,Terek Grozny,27,68.37
+174,Wolverhampton Wanderers,30,68.37
+175,CD Tenerife,28,68.36
+176,FC Arouca,26,68.35
+177,Boavista FC,29,68.34
+178,FC Utrecht,30,68.33
+179,FC Ingolstadt 04,27,68.33
+180,FC Rostov,26,68.31
+181,Reading,30,68.3
+182,Moreirense FC,26,68.27
+183,Akhisar Belediyespor,27,68.26
+184,Colo-Colo,28,68.25
+185,Goiás,20,68.25
+186,Ponte Preta,20,68.25
+187,Brighton & Hove Albion,30,68.23
+188,Nottingham Forest,30,68.23
+189,Kardemir Karabükspor,26,68.23
+190,Vitória,20,68.2
+191,Vitesse,26,68.19
+192,SV Zulte-Waregem,25,68.16
+193,Ipswich Town,30,68.13
+194,Leeds United,30,68.13
+195,Gençlerbirliği SK,25,68.12
+196,Millonarios FC,28,68.07
+197,Real Oviedo,28,68.07
+198,Legia Warszawa,25,68.04
+199,Elche CF,28,67.96
+200,Deportivo Toluca,29,67.93
+201,Sport Club do Recife,20,67.9
+202,Gaziantepspor,25,67.88
+203,Criciúma,20,67.85
+204,Cádiz CF,28,67.82
+205,KV Kortrijk,22,67.82
+206,1. FC Union Berlin,27,67.81
+207,Eintracht Braunschweig,26,67.81
+208,Santos Laguna,27,67.78
+209,Queens Park Rangers,30,67.77
+210,Kaizer Chiefs,28,67.75
+211,Chapecoense,20,67.75
+212,West Bromwich Albion,32,67.72
+213,Club América,28,67.71
+214,Gimnàstic de Tarragona,28,67.71
+215,Tiburones Rojos de Veracruz,30,67.7
+216,Derby County,30,67.67
+217,U.N.A.M.,27,67.63
+218,Guadalajara,29,67.59
+219,Independiente Medellín,28,67.57
+220,Cruzeiro,20,67.55
+221,Frosinone,26,67.54
+222,Córdoba CF,28,67.54
+223,Lechia Gdańsk,27,67.52
+224,Real Zaragoza,28,67.5
+225,Crotone,25,67.48
+226,Celtic,30,67.47
+227,Seattle Sounders FC,28,67.46
+228,AS Nancy Lorraine,29,67.45
+229,Toronto FC,29,67.45
+230,SC Heerenveen,28,67.43
+231,Universidad de Chile,28,67.43
+232,Vancouver Whitecaps FC,28,67.43
+233,Preston North End,27,67.41
+234,Atlético Mineiro,20,67.4
+235,Joinville,20,67.4
+236,Bari,28,67.39
+237,Deportivo Cali,28,67.39
+238,Kasimpaşa SK,28,67.39
+239,Estoril Praia,23,67.39
+240,Stade de Reims,28,67.36
+241,FC Metz,33,67.33
+242,Columbus Crew SC,28,67.32
+243,TSV 1860 München,28,67.32
+244,Rosenborg BK,25,67.32
+245,CD Numancia,28,67.29
+246,Orlando Pirates,28,67.29
+247,Sevilla Atlético,27,67.26
+248,Palermo,28,67.18
+249,Vasco da Gama,20,67.15
+250,Querétaro,27,67.15
+251,RCD Mallorca,28,67.14
+252,Estudiantes de La Plata,30,67.13
+253,Club Necaxa,25,67.12
+254,Sporting de Charleroi,27,67.11
+255,1. FC Nürnberg,28,67.11
+256,SD Huesca,28,67.11
+257,UCAM Murcia CF,25,67.08
+258,CD Tondela,25,67.04
+259,Pescara,32,67.03
+260,Heracles Almelo,25,67.0
+261,Fulham,30,66.93
+262,Wigan Athletic,30,66.93
+263,Burnley,33,66.91
+264,Club Atlético Huracán,30,66.87
+265,AD Alcorcón,28,66.86
+266,FC Dallas,27,66.85
+267,CD Nacional,26,66.85
+268,CD Feirense,28,66.82
+269,LA Galaxy,28,66.82
+270,Club Tijuana,27,66.81
+271,Antalyaspor,30,66.8
+272,Avaí FC,20,66.8
+273,Club Atlético Colón,28,66.79
+274,Jeju United FC,28,66.79
+275,FC Ufa,26,66.77
+276,Jaguares de Chiapas,30,66.77
+277,SK Rapid Wien,27,66.74
+278,Rosario Central,30,66.73
+279,CD Lugo,28,66.71
+280,CD Mirandés,27,66.7
+281,Club León,30,66.67
+282,Pachuca,26,66.65
+283,Alanyaspor,29,66.62
+284,New England Revolution,26,66.62
+285,Orlando City SC,30,66.6
+286,Portland Timbers,30,66.6
+287,Lech Poznań,25,66.6
+288,FC Red Bull Salzburg,27,66.59
+289,FC Orenburg,28,66.57
+290,Suwon Samsung Bluewings,28,66.54
+291,Malmö FF,27,66.52
+292,Carpi,26,66.5
+293,Excelsior,26,66.46
+294,Club Atlas,30,66.43
+295,Montreal Impact,30,66.43
+296,PEC Zwolle,30,66.43
+297,Sangju Sangmu FC,28,66.43
+298,Newell's Old Boys,26,66.42
+299,SV Sandhausen,27,66.41
+300,Sint-Truidense VV,27,66.41
+301,Sporting Lokeren,27,66.41
+302,New York City FC,26,66.38
+303,KV Mechelen,27,66.37
+304,Al Hilal,30,66.37
+305,FC Groningen,29,66.28
+306,Birmingham City,30,66.27
+307,Sporting Kansas City,27,66.26
+308,Adanaspor,28,66.25
+309,Al Ahli,30,66.23
+310,Atlético Tucumán,30,66.2
+311,Cesena,26,66.19
+312,Bristol City,30,66.17
+313,Club Atlético Banfield,29,66.14
+314,Racing Club de Lens,26,66.12
+315,San Jose Earthquakes,29,66.1
+316,Godoy Cruz,30,66.1
+317,SpVgg Greuther Fürth,28,66.07
+318,FC Anzhi Makhachkala,30,66.07
+319,FC Twente,30,66.07
+320,Fortuna Düsseldorf,28,66.04
+321,Karlsruher SC,28,66.04
+322,Roda JC Kerkrade,30,65.97
+323,Jeonbuk Hyundai Motors,28,65.96
+324,Kawasaki Frontale,30,65.9
+325,Gimnasia y Esgrima La Plata,30,65.87
+326,Ulsan Hyundai FC,28,65.86
+327,Unión Española,26,65.85
+328,1. FC Heidenheim 1846,25,65.84
+329,FC St. Pauli,28,65.82
+330,Philadelphia Union,30,65.8
+331,FC Seoul,28,65.79
+332,Çaykur Rizespor,28,65.79
+333,Urawa Red Diamonds,30,65.77
+334,FC Ural Yekaterinburg,30,65.73
+335,New York Red Bulls,30,65.73
+336,Bolton Wanderers,28,65.71
+337,Cardiff City,30,65.7
+338,Brentford,30,65.67
+339,Puebla FC,30,65.67
+340,Kashima Antlers,28,65.64
+341,Chicago Fire,29,65.62
+342,BSC Young Boys,27,65.59
+343,DC United,30,65.57
+344,Amkar Perm,23,65.52
+345,Arsenal de Sarandí,30,65.5
+346,Once Caldas,28,65.5
+347,VfL Bochum 1848,28,65.5
+348,Colorado Rapids,24,65.5
+349,KVC Westerlo,22,65.45
+350,Defensa y Justicia,30,65.43
+351,Clermont Foot 63,24,65.38
+352,Waasland-Beveren,27,65.37
+353,Stade Brestois 29,25,65.36
+354,Willem II,29,65.34
+355,Red Star FC,28,65.32
+356,FC Würzburger Kickers,23,65.26
+357,CD Universidad de Concepción,28,65.25
+358,Wisła Kraków,25,65.24
+359,1. FC Kaiserslautern,28,65.21
+360,DSC Arminia Bielefeld,28,65.21
+361,Deportes Tolima,28,65.21
+362,Spezia,28,65.18
+363,Arsenal Tula,30,65.17
+364,Huddersfield Town,30,65.17
+365,ADO Den Haag,29,65.14
+366,GFC Ajaccio,25,65.12
+367,Benevento,28,65.11
+368,US Salernitana 1919,27,65.07
+369,Krylya Sovetov Samara,30,65.07
+370,FC Midtjylland,26,65.04
+371,Charlton Athletic,28,65.04
+372,SG Dynamo Dresden,28,65.04
+373,Vicenza,28,65.04
+374,Sparta Rotterdam,30,65.0
+375,Houston Dynamo,29,65.0
+376,ESTAC Troyes,28,64.96
+377,BK Häcken,26,64.96
+378,Novara,28,64.93
+379,KAS Eupen,27,64.93
+380,Real Salt Lake,29,64.9
+381,SK Brann,23,64.83
+382,Śląsk Wrocław,22,64.82
+383,NEC Nijmegen,27,64.7
+384,Molde FK,25,64.68
+385,Rotherham United,30,64.63
+386,Le Havre AC,26,64.62
+387,CD Antofagasta,28,64.61
+388,Djurgårdens IF,24,64.58
+389,FC Erzgebirge Aue,26,64.58
+390,Al Nassr,30,64.57
+391,IF Elfsborg,23,64.57
+392,La Equidad,28,64.54
+393,Blackburn Rovers,30,64.5
+394,FC Sochaux-Montbéliard,28,64.5
+395,Royal Excel Mouscron,27,64.48
+396,Vélez Sarsfield,30,64.47
+397,Sheffield United,28,64.46
+398,Audax Italiano,26,64.46
+399,CD O'Higgins,28,64.43
+400,Kalmar FF,27,64.41
+401,Ternana,28,64.39
+402,Kashiwa Reysol,27,64.33
+403,Jaguares de Córdoba,25,64.32
+404,RC Strasbourg Alsace,26,64.31
+405,SK Sturm Graz,27,64.3
+406,Odds BK,25,64.28
+407,Al Ittihad,30,64.27
+408,Club Atlético Aldosivi,28,64.25
+409,Pisa,27,64.22
+410,FC St. Gallen,24,64.21
+411,Chamois Niortais Football Club,25,64.16
+412,Tours FC,26,64.15
+413,Rionegro Águilas,28,64.14
+414,Club Atlético Tigre,30,64.13
+415,Avellino,25,64.12
+416,Incheon United FC,28,64.11
+417,AIK,26,64.08
+418,FC Sion,26,64.08
+419,Football Bourg En Bresse Peronnas 01,25,64.04
+420,Club Deportes Temuco,26,64.04
+421,Jagiellonia Białystok,27,64.04
+422,Club Atlético Sarmiento,30,64.0
+423,Strømsgodset IF,23,63.96
+424,Jeonnam Dragons,28,63.93
+425,Hammarby IF,26,63.92
+426,IFK Göteborg,24,63.92
+427,Rangers FC,30,63.9
+428,Pohang Steelers,28,63.89
+429,Sagan Tosu,27,63.89
+430,Östersunds FK,26,63.88
+431,Go Ahead Eagles,26,63.85
+432,San Martín de San Juan,29,63.83
+433,FC Tokyo,27,63.81
+434,Club Atlético Talleres,28,63.79
+435,Unión de Santa Fe,30,63.77
+436,Sydney FC,23,63.74
+437,Belgrano de Córdoba,30,63.73
+438,Nîmes Olympique,25,63.68
+439,CD Everton de Viña del Mar,28,63.64
+440,Sarpsborg 08 FF,25,63.64
+441,Perugia,27,63.63
+442,FK Austria Wien,26,63.62
+443,AJ Auxerre,28,63.61
+444,Brescia,28,63.61
+445,Burton Albion,28,63.61
+446,Quilmes Atlético Club,30,63.6
+447,Vissel Kobe,29,63.59
+448,Deportes Iquique,28,63.57
+449,Trapani,28,63.57
+450,Vålerenga Fotball,25,63.56
+451,Sanfrecce Hiroshima,28,63.54
+452,Stade Lavallois Mayenne FC,28,63.5
+453,Patronato,26,63.5
+454,US Orléans Loiret Football,23,63.48
+455,Deportivo Pasto,28,63.46
+456,Amiens SC,27,63.44
+457,Cracovia,27,63.41
+458,Club Atlético Temperley,26,63.38
+459,Gamba Osaka,30,63.37
+460,Brisbane Roar,25,63.36
+461,Atlético de Rafaela,30,63.33
+462,Grasshopper Club Zürich,26,63.31
+463,Piast Gliwice,27,63.3
+464,Valenciennes FC,27,63.3
+465,Zagłębie Lubin,27,63.3
+466,Brøndby IF,24,63.29
+467,FC Pro Vercelli 1892,28,63.29
+468,SPAL,28,63.29
+469,Barnsley,30,63.27
+470,Heart of Midlothian,28,63.25
+471,Ascoli,28,63.21
+472,Milton Keynes Dons,26,63.19
+473,San Luis de Quillota,28,63.11
+474,Atlético Bucaramanga,28,63.07
+475,CD Cobresal,28,63.07
+476,Santiago Wanderers,28,63.07
+477,Bury,28,63.0
+478,Alianza Petrolera,27,62.93
+479,Patriotas Boyacá FC,27,62.93
+480,Perth Glory,24,62.92
+481,Melbourne Victory,23,62.91
+482,CD Palestino,27,62.89
+483,IFK Norrköping,27,62.89
+484,Aberdeen,23,62.87
+485,CD Huachipato,28,62.71
+486,SV Mattersburg,27,62.7
+487,Arka Gdynia,25,62.68
+488,Latina,28,62.57
+489,St. Johnstone FC,24,62.54
+490,Tromsø IL,25,62.52
+491,Al Shabab,30,62.5
+492,Aarhus GF,27,62.48
+493,SV Ried,25,62.48
+494,Atlético Huila,28,62.46
+495,Western Sydney Wanderers,25,62.44
+496,Northampton Town,24,62.38
+497,Southend United,28,62.36
+498,Aalesunds FK,23,62.35
+499,Pogoń Szczecin,26,62.35
+500,Bruk-Bet Termalica Nieciecza,27,62.33
+501,Rochdale,28,62.32
+502,Club Olimpo,30,62.3
+503,Cortuluá,28,62.21
+504,Ruch Chorzów,25,62.16
+505,Viking FK,25,62.16
+506,AC Ajaccio,27,62.15
+507,Stabæk Fotball,25,62.12
+508,Korona Kielce,25,62.08
+509,Seongnam FC,28,62.04
+510,Oxford United,28,61.96
+511,Örebro SK,25,61.96
+512,Yokohama F. Marinos,28,61.93
+513,Adelaide United,24,61.92
+514,SønderjyskE,27,61.89
+515,Wolfsberger AC,27,61.89
+516,Oldham Athletic,27,61.85
+517,Górnik Łęczna,26,61.81
+518,Coventry City,28,61.75
+519,Virtus Entella,24,61.75
+520,SCR Altach,27,61.74
+521,Millwall,28,61.71
+522,Ross County FC,30,61.63
+523,Port Vale,28,61.57
+524,Inverness Caledonian Thistle,27,61.56
+525,Portsmouth,27,61.56
+526,Wisła Płock,24,61.54
+527,Lillestrøm SK,22,61.5
+528,FC Luzern,25,61.48
+529,Cittadella,28,61.46
+530,FK Haugesund,25,61.44
+531,Scunthorpe United,28,61.43
+532,Odense Boldklub,24,61.42
+533,Wellington Phoenix,24,61.42
+534,Crawley Town,22,61.36
+535,GwangJu FC,28,61.36
+536,Plymouth Argyle,28,61.36
+537,Al Fateh,30,61.3
+538,Al Taawoun,28,61.29
+539,Colchester United,28,61.29
+540,Melbourne City FC,25,61.28
+541,Blackpool,24,61.25
+542,Helsingborgs IF,26,61.15
+543,FC Lausanne-Sport,27,61.15
+544,Suwon FC,28,61.14
+545,FC Admira Wacker Mödling,27,61.11
+546,Randers FC,25,61.08
+547,Lyngby BK,27,61.04
+548,Al Qadisiyah,30,61.03
+549,Envigado FC,28,61.0
+550,Partick Thistle FC,27,61.0
+551,Aalborg BK,26,60.96
+552,Jönköpings Södra IF,25,60.96
+553,Walsall,28,60.93
+554,Peterborough United,26,60.92
+555,Chesterfield,28,60.89
+556,Mansfield Town,28,60.89
+557,Wycombe Wanderers,24,60.88
+558,Boyacá Chicó FC,26,60.85
+559,Fleetwood Town,28,60.79
+560,Vegalta Sendai,29,60.76
+561,Bradford City,28,60.75
+562,Shonan Bellmare,24,60.75
+563,Ventforet Kofu,30,60.73
+564,Doncaster Rovers,26,60.73
+565,Gillingham,28,60.68
+566,Al Raed,30,60.63
+567,Shrewsbury,28,60.54
+568,Omiya Ardija,30,60.47
+569,FC Lugano,27,60.44
+570,Newcastle Jets,25,60.44
+571,Bristol Rovers,28,60.43
+572,Sogndal Fotball,25,60.36
+573,AFC Wimbledon,28,60.36
+574,Notts County,28,60.36
+575,Carlisle United,28,60.29
+576,AC Horsens,24,60.17
+577,HJK Helsinki,28,60.14
+578,Al Wehda,30,60.13
+579,Kilmarnock,30,60.13
+580,GIF Sundsvall,27,60.07
+581,Júbilo Iwata,30,60.03
+582,Dundee FC,25,60.0
+583,FC Vaduz,24,59.92
+584,FC Tom Tomsk,30,59.9
+585,Ettifaq FC,29,59.83
+586,SKN St. Pölten,27,59.78
+587,Al Khaleej,30,59.73
+588,FK Bodø/Glimt,18,59.72
+589,Swindon Town,28,59.64
+590,Yeovil Town,24,59.54
+591,Esbjerg fB,24,59.46
+592,Al Faisaly,30,59.43
+593,Hamilton Academical FC,30,59.43
+594,Dundalk,23,59.35
+595,IK Start,24,59.33
+596,Viborg FF,25,59.32
+597,Central Coast Mariners,24,59.29
+598,Cambridge United,27,59.26
+599,Exeter City,28,59.11
+600,Luton Town,27,59.07
+601,Avispa Fukuoka,25,59.04
+602,Gefle IF,18,58.94
+603,Motherwell,30,58.93
+604,FC Thun,27,58.89
+605,Newport County,28,58.86
+606,Falkenbergs FF,20,58.85
+607,Silkeborg IF,23,58.74
+608,Albirex Niigata,30,58.67
+609,Al Batin,30,58.57
+610,Nagoya Grampus,19,58.42
+611,Fortaleza CEIF,20,58.35
+612,St. Patrick's Athletic,25,58.32
+613,Accrington Stanley,26,58.23
+614,Grimsby Town,26,58.19
+615,Stevenage,28,58.18
+616,FC Nordsjælland,27,58.07
+617,Morecambe,20,57.9
+618,Cheltenham Town,24,57.67
+619,Cork City,25,57.56
+620,Hartlepool United,28,57.29
+621,Leyton Orient,28,57.04
+622,Shamrock Rovers,25,56.84
+623,Sligo Rovers,25,56.6
+624,Derry City,25,56.4
+625,Crewe Alexandra,28,56.21
+626,Barnet,28,56.14
+627,Bray Wanderers,22,56.05
+628,Bohemian FC,25,55.72
+629,Finn Harps,25,54.72
+630,Galway United,25,54.12
+631,Longford Town,24,52.21
+632,Wexford Youths,22,51.86
