@@ -1,0 +1,21 @@
+n,Konteks Skala FIFA,Total Match (M),Digit n!,Notasi Ilmiah n!,Batch Repeats,Iteratif (µs),Rekursif (µs),Rasio (Rek/Iter),Status Iteratif,Status Rekursif
+0,Base Case (<= 1 tim),0,1,1,500,1.027,0.291,0.28,OK,OK
+1,Base Case (<= 1 tim),0,1,1,500,1.074,0.329,0.31,OK,OK
+2,Mini-Grup Turnamen,1,1,2.0000 x 10^0,500,0.555,0.518,0.93,OK,OK
+4,Mini-Grup Turnamen,6,2,2.4000 x 10^1,500,0.555,0.996,1.79,OK,OK
+8,Fase Grup Besar,28,5,4.0320 x 10^4,500,1.508,2.266,1.5,OK,OK
+12,Skala 1 Liga Top,66,9,4.7900 x 10^8,500,0.977,3.815,3.91,OK,OK
+16,Skala 1 Liga Top,120,14,2.0923 x 10^13,500,1.734,4.905,2.83,OK,OK
+20,Skala 1 Liga Top,190,19,2.4329 x 10^18,500,1.524,5.573,3.66,OK,OK
+24,Turnamen 32 Tim,276,24,6.2045 x 10^23,500,1.8,6.787,3.77,OK,OK
+32,Turnamen 32 Tim,496,36,2.6313 x 10^35,500,2.378,9.277,3.9,OK,OK
+64,Skala Tim Nasional FIFA,2016,90,1.2689 x 10^89,200,4.873,19.003,3.9,OK,OK
+100,Skala Tim Nasional FIFA,4950,158,9.3326 x 10^157,200,8.381,30.462,3.63,OK,OK
+150,Skala Tim Nasional FIFA,11175,263,5.7134 x 10^262,50,15.95,47.166,2.96,OK,OK
+200,Skala Klub Unik FIFA,19900,375,7.8866 x 10^374,50,21.398,65.974,3.08,OK,OK
+300,Skala Klub Unik FIFA,44850,615,3.0606 x 10^614,50,40.108,124.456,3.1,OK,OK
+500,Skala Klub Unik FIFA,124750,1135,1.2201 x 10^1134,15,96.067,274.367,2.86,OK,OK
+750,Stress Test (> total tim),280875,1833,2.5808 x 10^1832,15,241.567,466.287,1.93,OK,OK
+1000,Stress Test (> total tim),499500,2568,4.0239 x 10^2567,15,402.6,794.38,1.97,OK,OK
+1500,Stress Test (> total tim),1124250,4115,4.8120 x 10^4114,5,698.52,1204.42,1.72,OK,OK
+2000,Stress Test (> total tim),1999000,5736,3.3163 x 10^5735,5,1213.74,1747.16,1.44,OK,OK
